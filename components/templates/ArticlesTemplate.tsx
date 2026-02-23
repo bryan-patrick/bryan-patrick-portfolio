@@ -49,8 +49,8 @@ export default function ArticlesTemplate({
           id="main-content"
           sx={{
             position: "relative",
-            width: '1200px',
-            minHeight: '400px',
+            width: '1120px',
+            minHeight: '900px',
             backgroundColor: "background.paper",
             border: 1,
             borderColor: "divider",
